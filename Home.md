@@ -3,8 +3,8 @@ This is an editable Markdown version of the documentation done by Matt Wootton a
 The markdown was created in and is intended for use with Kevin Giszewski's Bookshelf Package. (https://our.umbraco.org/projects/backoffice-extensions/bookshelf/)
 ####To install this in an Umbraco site -
 
-    1. Install Bookshelf
-    2. Use the url of this repository to download the manual directly into the bookshelf plugin
+1. Install Bookshelf
+2. Use the url of this repository to download the manual directly into the bookshelf plugin
 
 This is also available as an Umbraco Package (Url to come)
 
